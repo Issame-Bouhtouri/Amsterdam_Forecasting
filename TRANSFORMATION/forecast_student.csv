@@ -1,0 +1,22 @@
+education_type,year,forecast_students,best_model
+Primary education ,2026,58738,ARIMA
+Primary education ,2027,58720,ARIMA
+Primary education ,2028,58708,ARIMA
+Secundary eduction for special needs childeren,2026,2740,Naive
+Secundary eduction for special needs childeren,2027,2740,Naive
+Secundary eduction for special needs childeren,2028,2740,Naive
+Secundary education,2026,41270,Linear
+Secundary education,2027,41817,Linear
+Secundary education,2028,42365,Linear
+Secundary education for adults,2026,1008,Prophet
+Secundary education for adults,2027,1035,Prophet
+Secundary education for adults,2028,1062,Prophet
+Vocational education,2026,16443,Linear
+Vocational education,2027,16349,Linear
+Vocational education,2028,16255,Linear
+University of applied sciences (bachelor),2026,24124,Prophet
+University of applied sciences (bachelor),2027,24057,Prophet
+University of applied sciences (bachelor),2028,23989,Prophet
+University (masters),2026,37816,ARIMA
+University (masters),2027,37754,ARIMA
+University (masters),2028,37790,ARIMA
